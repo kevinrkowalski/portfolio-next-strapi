@@ -2,58 +2,142 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer utilities {
-  .left-unset {
-    left: unset;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    @apply bg-sage-200 text-ink;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-sage-500 ring-offset-2 ring-offset-paper;
   }
 }
 
-.highlight {
-  position: relative;
+@layer components {
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-sage-600 sm:tracking-[0.22em];
+  }
+
+  .eyebrow::before {
+    content: '';
+    @apply h-px w-8 bg-sage-400;
+  }
+
+  .eyebrow-light {
+    @apply text-sage-200;
+  }
+
+  .eyebrow-light::before {
+    @apply bg-sage-300;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold tracking-wide transition duration-200;
+  }
+
+  .btn-primary {
+    @apply btn bg-ink text-paper hover:bg-sage-700;
+  }
+
+  .btn-ghost {
+    @apply btn border border-ink/15 text-ink hover:border-ink/40 hover:bg-white/60;
+  }
+
+  .link-arrow {
+    @apply inline-flex items-center gap-2 font-semibold text-ink underline decoration-sage-300 decoration-2 underline-offset-[6px] transition hover:decoration-sage-600;
+  }
+
+  .field-label {
+    @apply mb-2 block text-sm font-medium text-ink-700;
+  }
+
+  .field {
+    @apply block w-full rounded-xl border border-ink/15 bg-paper/60 px-4 py-3 text-ink shadow-sm transition placeholder:text-ink-500/60 focus:border-sage-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sage-200;
+  }
 }
 
-.highlight::after {
-  background-color: #88bbbc;
-  content: "";
-  display: block;
-  height: 2rem;
-  left: -2.5%;
-  opacity: .3;
-  position: absolute;
-  top: 50%;
-  width: 105%;
-  z-index: -1;
+/* Long-form text from Markdown (location pages, project descriptions). */
+.prose-elegant {
+  @apply text-[1.0625rem] leading-relaxed text-ink-700;
 }
 
-.carousel .slide img {
-  max-height: calc((1000 / 16) * 1rem);
-  object-fit: contain;
+.prose-elegant > * + * {
+  @apply mt-5;
 }
 
-.carousel .control-arrow {
-  background: #acacac !important;
+.prose-elegant h2 {
+  @apply mt-14 font-display text-3xl leading-tight text-ink sm:text-4xl;
 }
 
-.article h2 {
-  @apply text-4xl lg:text-5xl font-bold font-serif my-4;
+.prose-elegant h3 {
+  @apply mt-8 text-lg font-semibold text-ink;
 }
 
-.article p {
-  @apply mb-4;
+.prose-elegant a {
+  @apply font-semibold text-sage-700 underline decoration-sage-300 underline-offset-4 hover:decoration-sage-600;
 }
 
-.article ul {
-  @apply list-disc;
+.prose-elegant ul {
+  @apply grid gap-x-8 gap-y-2 pl-0 sm:grid-cols-2;
 }
 
-.article ol {
-  @apply list-decimal;
+.prose-elegant ul li {
+  @apply relative pl-6;
 }
 
-.article :is(ul, ol) {
-  @apply ml-8;
+.prose-elegant ul li::before {
+  content: '';
+  @apply absolute left-0 top-[0.7em] h-1.5 w-1.5 rounded-full bg-sage-500;
 }
 
-.article a {
-  @apply font-bold text-brand-gray;
+.prose-elegant iframe {
+  @apply mt-10 rounded-2xl shadow-card;
+}
+
+/* Project image carousel (react-responsive-carousel) styled to match the site. */
+.project-carousel .carousel .slide {
+  @apply bg-transparent;
+}
+
+.project-carousel .carousel .control-dots {
+  @apply m-0 pb-4;
+}
+
+.project-carousel .carousel .control-dots .dot {
+  @apply mx-1 h-2 w-2 bg-ink opacity-25 shadow-none transition-all;
+}
+
+.project-carousel .carousel .control-dots .dot.selected,
+.project-carousel .carousel .control-dots .dot:hover {
+  @apply w-6 rounded-full bg-sage-600 opacity-100;
+}
+
+.project-carousel .carousel.carousel-slider .control-arrow {
+  @apply top-1/2 mx-1.5 flex h-9 w-9 sm:mx-3 sm:h-11 sm:w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 p-0 opacity-100 shadow-card transition hover:bg-white;
+}
+
+.project-carousel .carousel .control-arrow:before {
+  @apply m-0;
+}
+
+.project-carousel .carousel .control-prev.control-arrow:before {
+  border-right-color: #17181b;
+}
+
+.project-carousel .carousel .control-next.control-arrow:before {
+  border-left-color: #17181b;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

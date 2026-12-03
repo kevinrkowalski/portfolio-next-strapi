@@ -1,5 +1,15 @@
 import '../styles/globals.css'
 import Script from 'next/script'
+import { Inter, Instrument_Serif } from 'next/font/google'
+
+const sans = Inter({ subsets: ['latin'], variable: '--font-sans', display: 'swap' })
+const display = Instrument_Serif({
+  subsets: ['latin'],
+  weight: '400',
+  style: ['normal', 'italic'],
+  variable: '--font-display',
+  display: 'swap',
+})
 
 function MyApp({ Component, pageProps }) {
   return (
@@ -13,7 +23,9 @@ function MyApp({ Component, pageProps }) {
           })(window,document,'script','dataLayer','GTM-TFSQVCF');
         `}
       </Script>
-      <Component {...pageProps} />
+      <div className={`${sans.variable} ${display.variable} font-sans`}>
+        <Component {...pageProps} />
+      </div>
     </>
   )
 }

@@ -4,7 +4,8 @@ import { useRouter } from 'next/router'
 const SeoHead = ({ title, description, canonical, robots }) => {
   const shortTitle = " | Kevin Kowalski"
   const longTitle = " | Kevin Kowalski - Web Developer"
-  const siteTitle = (title + longTitle).length > 60 ? shortTitle : longTitle
+  // Titles that already name Kevin are used as-is, so the name is never repeated.
+  const siteTitle = title.includes("Kevin Kowalski") ? "" : (title + longTitle).length > 60 ? shortTitle : longTitle
   const router = useRouter()
 
   return (

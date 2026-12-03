@@ -3,23 +3,22 @@ import Image from 'next/image'
 
 import SeoHead from '../components/SeoHead'
 import Page from '../layouts/Page'
-import { fetchDb, getExcerpt, prefixServerUrl } from "../helpers/helpers"
+import { getExcerpt } from "../helpers/helpers"
+import { getProjects, getSkills } from "../lib/content"
 import circleDownChevron from '../public/img/circled-down-chevron.svg'
 import githubIcon from '../public/img/github.svg'
 import emailIcon from '../public/img/email.svg'
 import phoneIcon from '../public/img/phone.svg'
 import kevinImg from '../public/img/Kevin.png'
 
-export default function Home({ menuItems, projects, homePageContent }) {
-  const skills = homePageContent.data.attributes.Skills.data
-
+export default function Home({ projects, skills }) {
   return (
     <>
       <SeoHead
         title="Kevin Kowalski | Web Developer, Designer, Marketer"
         description="Kevin Kowalski is a web designer and developer for hire. Check out some of my latest work or reach out and start a project!"
       />
-      <Page menuItems={menuItems}>
+      <Page>
         <section className="container mx-auto my-16 md:my-32 lg:my-56 p-4 grid md:grid-cols-2 items-center gap-12">
           <div>
             <h1 className='font-serif text-6xl mb-4'>
@@ -50,18 +49,18 @@ export default function Home({ menuItems, projects, homePageContent }) {
         <section id="work" className="container mx-auto my-16 p-4">
           <span className='mb-4 block'>MY PORTFOLIO</span>
           <h2 className='font-serif text-5xl mb-16 lg:mb-32'>Previous Work</h2>
-          {projects.data.map((project, index) => {
-            const { Title, Description, FeaturedImage, slug } = project.attributes
-            const { url, width, height, alternativeText } = FeaturedImage.data.attributes.formats.small
+          {projects.map((project, index) => {
+            const { title: Title, description: Description, featuredImage, slug } = project
+            const { src, width, height, alt } = featuredImage
             const reverseClasses = index % 2 !== 0 ? 'group reverse' : ''
             return (
-              <div key={project.id} className={`mb-32 last:mb-0 grid md:grid-cols-2 gap-8 lg:gap-32 items-center ${reverseClasses}`}>
+              <div key={slug} className={`mb-32 last:mb-0 grid md:grid-cols-2 gap-8 lg:gap-32 items-center ${reverseClasses}`}>
                 <div className='
                   relative 
                   lg:before:block lg:before:absolute lg:before:bg-neutral-100 lg:before:w-5/12 lg:before:h-[125%] lg:before:-top-8 lg:before:-left-20 lg:before:z-10 lg:before:group-[.reverse]:left-unset lg:before:group-[.reverse]:-right-20
                   lg:after:block lg:after:absolute lg:after:bg-project-pattern lg:after:w-2/12 lg:after:h-2/3 lg:after:-bottom-40 lg:after:-left-32 lg:after:bg-no-repeat lg:after:bg-contain lg:after:group-[.reverse]:left-unset lg:after:group-[.reverse]:-right-32
                 '>
-                  <Image src={prefixServerUrl(url)} width={width} height={height} alt={alternativeText || Title} className="shadow-md relative z-20 md:group-[.reverse]:ml-auto" />
+                  <Image src={src} width={width} height={height} alt={alt || Title} className="shadow-md relative z-20 md:group-[.reverse]:ml-auto" />
                 </div>
                 <div className='md:group-[.reverse]:order-first'>
                   <h3 className='font-serif text-4xl mb-4'>{Title}</h3>
@@ -78,12 +77,11 @@ export default function Home({ menuItems, projects, homePageContent }) {
             <h2 className='font-serif text-5xl mb-4 text-white'>What I Know</h2>
             <p className='text-white'>Forgive the tech jargon - these are just some of the technologies and tools I'm familiar with.</p>
             <ul className='grid grid-cols-2 md:grid-cols-5 gap-y-16 mt-8'>
-              {skills.map(skill => {
-                const { id, attributes: { alternativeText, height, width, url } } = skill
+              {skills.map(({ name, src, width, height }) => {
                 return (
-                  <li key={id} className="flex flex-col items-center">
-                    <Image src={prefixServerUrl(url)} className="h-24 w-24 object-contain" width={width} height={height} alt={alternativeText} />
-                    <span className='text-white mt-4'>{alternativeText}</span>
+                  <li key={name} className="flex flex-col items-center">
+                    <Image src={src} className="h-24 w-24 object-contain" width={width} height={height} alt={name} />
+                    <span className='text-white mt-4'>{name}</span>
                   </li>
                 )
               })}
@@ -138,17 +136,10 @@ export default function Home({ menuItems, projects, homePageContent }) {
 }
 
 export async function getStaticProps() {
-  const [menuItems, projects, homePageContent] = await Promise.all([
-    fetchDb('menus?filters\[slug\][$eq]=main-nav&populate=*'),
-    fetchDb('projects?populate=FeaturedImage'),
-    fetchDb('home-page?populate=*')
-  ])
-
   return {
     props: {
-      menuItems,
-      projects,
-      homePageContent
+      projects: getProjects(),
+      skills: getSkills()
     }
   }
 }

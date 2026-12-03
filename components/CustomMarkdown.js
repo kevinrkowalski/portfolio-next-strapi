@@ -4,15 +4,16 @@ import Link from 'next/link'
 
 const CustomMarkdown = ({ children, className }) => {
   return (
-    <ReactMarkdown
-      components={{
-        a: props => <Link href={props.href}>{props.children}</Link>
-      }}
-      className={className}
-      rehypePlugins={[rehypeRaw]}
-    >
-      {children}
-    </ReactMarkdown>
+    <div className={className}>
+      <ReactMarkdown
+        components={{
+          a: props => <Link href={props.href}>{props.children}</Link>
+        }}
+        rehypePlugins={[rehypeRaw]}
+      >
+        {children}
+      </ReactMarkdown>
+    </div>
   )
 }
 

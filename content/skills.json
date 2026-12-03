@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Git",
+    "src": "/img/uploads/git_f6eb79fad8.svg",
+    "width": 126,
+    "height": 126
+  },
+  {
+    "name": "CSS3",
+    "src": "/img/uploads/css3_ca052f6523.svg",
+    "width": 89,
+    "height": 126
+  },
+  {
+    "name": "HTML5",
+    "src": "/img/uploads/html5_53d0533f32.svg",
+    "width": 89,
+    "height": 125
+  },
+  {
+    "name": "JavaScript",
+    "src": "/img/uploads/javascript_f843336d7c.svg",
+    "width": 125,
+    "height": 125
+  },
+  {
+    "name": "Python",
+    "src": "/img/uploads/python_d2a4ce568b.svg",
+    "width": 88,
+    "height": 124
+  },
+  {
+    "name": "React",
+    "src": "/img/uploads/react_611ec1990d.svg",
+    "width": 102,
+    "height": 124
+  },
+  {
+    "name": "Webpack",
+    "src": "/img/uploads/webpack_58aee167ff.svg",
+    "width": 114,
+    "height": 126
+  },
+  {
+    "name": "PHP",
+    "src": "/img/uploads/php_ba8b53a258.svg",
+    "width": 122,
+    "height": 62
+  },
+  {
+    "name": "WordPress",
+    "src": "/img/uploads/wordpress_21c334b0c5.svg",
+    "width": 122,
+    "height": 125
+  },
+  {
+    "name": "Sass",
+    "src": "/img/uploads/sass_269f2d7132.svg",
+    "width": 126,
+    "height": 94
+  }
+]

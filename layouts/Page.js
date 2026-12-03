@@ -1,10 +1,10 @@
 import Header from "../components/Header"
 import Footer from "../components/Footer"
 
-const Page = ({ children, menuItems }) => {
+const Page = ({ children }) => {
   return (
     <>
-      <Header menuItems={menuItems} />
+      <Header />
       <main className="md:mt-24 min-h-[85vh]">
         {children}
       </main>

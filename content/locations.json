@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "massachusetts/northbridge/web-developer",
+    "locationName": "Northbridge, Massachusetts",
+    "title": "Northbridge Massachusetts Website Design & Development",
+    "contentFile": "massachusetts-northbridge-web-developer.md",
+    "featuredImage": {
+      "src": "/img/uploads/small_business_website_c270bc2bdc.avif",
+      "width": null,
+      "height": null,
+      "alt": null
+    },
+    "seo": {
+      "metaTitle": "Northbridge, MA Web Development",
+      "metaDescription": "If you need a quality, easy-to-use, and good-looking website for your small to medium sized business then you've come to the right place. Let's get started now!",
+      "metaRobots": null,
+      "structuredData": {
+        "@id": "",
+        "url": "https://kevinkowalski.dev/",
+        "name": "Kevin Kowalski - Web Development",
+        "@type": "ProfessionalService",
+        "image": "",
+        "address": {
+          "@type": "PostalAddress",
+          "postalCode": "01534",
+          "addressRegion": "MA",
+          "streetAddress": "",
+          "addressCountry": "US",
+          "addressLocality": "Northbridge"
+        },
+        "@context": "https://schema.org",
+        "telephone": "(401) 484-1232",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "opens": "00:00",
+          "closes": "23:59",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ]
+        }
+      }
+    }
+  }
+]

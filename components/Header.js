@@ -4,11 +4,11 @@ import { useState } from 'react'
 import useWindowSize from '../hooks/useWindowSize'
 
 import menuIcon from '../public/img/menu.svg'
+import menuItems from '../content/menu.json'
 
-const Header = ({ menuItems }) => {
+const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const windowWidth = useWindowSize().width
-  const actualMenuItems = menuItems.data[0].attributes.items.data
   const isHidden = (isMenuOpen || windowWidth > 768) ? '' : 'hidden';
 
   return (
@@ -23,17 +23,16 @@ const Header = ({ menuItems }) => {
           </button>
         </div>
         <ul className={`flex flex-col gap-4 absolute top-full left-0 w-full bg-white md:static md:flex-row md:w-auto ${isHidden}`}>
-          {actualMenuItems.map((item) => {
-            const { id, attributes: { url, title } } = item
+          {menuItems.map(({ url, title }) => {
             return (
-              <li key={id} className="p-4 w-full uppercase md:w-auto">
+              <li key={url} className="p-4 w-full uppercase md:w-auto">
                 <Link href={url} className="block text-center">{title}</Link>
               </li>
             )
           })}
         </ul>
       </nav>
-    </header >
+    </header>
   )
 }
 

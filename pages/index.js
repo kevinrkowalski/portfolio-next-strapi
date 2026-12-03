@@ -41,7 +41,7 @@ export default function Home({ projects, skills }) {
             <h1 className="mt-6 font-display text-[3.4rem] leading-[1.02] tracking-tight sm:text-7xl lg:text-[5rem]">
               Hello! I'm <em className="text-sage-600">Kevin Kowalski</em>.
             </h1>
-            <p className="mt-7 text-lg font-medium text-ink-800">Web developer building with Next.js, SvelteKit &amp; WordPress</p>
+            <p className="mt-7 text-lg font-medium text-ink-800">Web developer building with Svelte, SvelteKit &amp; WordPress</p>
             <p className="mt-4 max-w-xl text-lg leading-relaxed text-ink-600">
               I build and maintain production websites. Day to day, I keep a law firm's website updated and running
               smoothly, and I design and develop websites for small businesses, from custom WordPress themes to

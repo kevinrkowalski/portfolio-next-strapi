@@ -121,7 +121,7 @@
 }
 
 .project-carousel .carousel.carousel-slider .control-arrow {
-  @apply top-1/2 mx-3 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 p-0 opacity-100 shadow-card transition hover:bg-white;
+  @apply top-1/2 mx-1.5 flex h-9 w-9 sm:mx-3 sm:h-11 sm:w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 p-0 opacity-100 shadow-card transition hover:bg-white;
 }
 
 .project-carousel .carousel .control-arrow:before {

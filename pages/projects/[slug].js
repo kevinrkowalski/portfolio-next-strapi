@@ -39,7 +39,7 @@ const Project = ({ project, nextProject }) => {
             <div className="project-carousel overflow-hidden rounded-[1.75rem] bg-white p-2 shadow-card ring-1 ring-ink/5 sm:p-3">
               <Carousel showThumbs={false} showStatus={false} infiniteLoop useKeyboardArrows swipeable emulateTouch>
                 {sliderImages.map(({ src, width, height, alt }, index) => (
-                  <div key={src} className="flex h-[min(68vh,40rem)] items-center justify-center rounded-[1.25rem] bg-paper-100 pb-10 pt-4 sm:pt-6">
+                  <div key={src} className="flex h-[22rem] items-center justify-center rounded-[1.25rem] bg-paper-100 px-12 pb-10 pt-4 sm:h-[min(68vh,40rem)] sm:px-16 sm:pt-6">
                     <Image
                       src={src}
                       width={width}

@@ -3,6 +3,18 @@
     "slug": "therapist-website",
     "title": "Therapist Website",
     "description": "This website was needed by a therapist looking to grow her online presence. She had never had a website before and was looking to present information to new potential clientele in a friendly and inviting way.\n\nWe started the project by discussing her needs and going over all the features she wanted to see on her new site. From there, we talked design basics and she sent me some ideas of sites she liked. Once we had that together, I drafted up some designs and after approval built the site. It was built to be fully responsive and look great on devices of all sizes from mobile phones to desktop computers.\n\nThe website was built to put a focus on sharing information regarding her services while allowing potential clients a quick way to contact her for an appointment. Since completion, the client has received numerous communications from potential clientele via her website.",
+    "tags": [
+      "WordPress",
+      "PHP",
+      "Sass",
+      "Custom theme"
+    ],
+    "links": [
+      {
+        "label": "Visit live site",
+        "url": "https://kristynkowalski.com"
+      }
+    ],
     "featuredImage": {
       "src": "/img/uploads/therapist-website-featured.webp",
       "width": 1000,
@@ -45,36 +57,42 @@
     "slug": "bay-state-web-development",
     "title": "Bay State Web Development",
     "description": "This website was created for the start of my own web development company called Bay State Web Development. I wanted to create a site that was both professional and fun. I created this site using NextJS and Tailwind. The main goal of the website is to showcase some of my projects, information about the company itself, as well as provide an easy way for potential clients to reach out.\n\nPlease feel free to browse the site at [baystatewebdevelopment.com](https://baystatewebdevelopment.com) and fill out the form or contact me if you're interested in starting a new project!",
+    "tags": [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "Cloudflare Pages"
+    ],
+    "links": [
+      {
+        "label": "Visit live site",
+        "url": "https://baystatewebdevelopment.com"
+      }
+    ],
     "featuredImage": {
       "src": "/img/uploads/bay-state-web-development-featured.webp",
-      "width": 1000,
-      "height": 529,
-      "alt": "Bay State Web Development website screenshot"
+      "width": 1265,
+      "height": 672,
+      "alt": "Bay State Web Development home page"
     },
     "sliderImages": [
       {
-        "src": "/img/uploads/bay_state_web_development_responsive_b3119ba023.webp",
-        "width": 2458,
-        "height": 1244,
-        "alt": null
+        "src": "/img/uploads/bay-state-web-development-featured.webp",
+        "width": 1265,
+        "height": 672,
+        "alt": "Bay State Web Development home page"
       },
       {
-        "src": "/img/uploads/bay_state_web_development_homepage_f96265d0da.webp",
-        "width": 2880,
-        "height": 9170,
-        "alt": null
+        "src": "/img/uploads/bay-state-2026-about.webp",
+        "width": 1265,
+        "height": 800,
+        "alt": "Bay State Web Development about page"
       },
       {
-        "src": "/img/uploads/About_Us_Bay_State_Web_Devlopment_36057007d7.webp",
-        "width": 2880,
-        "height": 4258,
-        "alt": null
-      },
-      {
-        "src": "/img/uploads/Contact_Us_Bay_State_Web_Devlopment_befe321733.webp",
-        "width": 2880,
-        "height": 2582,
-        "alt": null
+        "src": "/img/uploads/bay-state-2026-contact.webp",
+        "width": 1265,
+        "height": 800,
+        "alt": "Bay State Web Development contact page"
       }
     ],
     "seo": {
@@ -87,6 +105,17 @@
     "slug": "medical-supplies-website",
     "title": "Medical Supplies Website",
     "description": "This site was created for a medical sales professional who had previously only been selling products through catalogs. He wanted the site to feel fun and lighthearted, while still being professional and clean.\n\nThe website features a fully responsive design to suit customers on all devices including phones, tablets, and desktops. It also includes a full storefront with all the medical products listed and available for purchase. This site was created with a fellow designer and developer; together we crafted the layout and built the functionality to meet the needs of the owner.",
+    "tags": [
+      "WordPress",
+      "WooCommerce",
+      "Responsive design"
+    ],
+    "links": [
+      {
+        "label": "Visit live site",
+        "url": "https://midmanmed.com"
+      }
+    ],
     "featuredImage": {
       "src": "/img/uploads/medical-supplies-website-featured.webp",
       "width": 1000,
@@ -135,6 +164,13 @@
     "slug": "strategy-360-rebuild",
     "title": "Strategy 360 Rebuild",
     "description": "This website was completely non-functional and was showing PHP errors when I was brought in to restore it to its previous state. The website was built with a fully custom WordPress theme.\n\nAfter some investigation, I found the main causes of the PHP errors and worked to fix them. After fixing the cause of the errors, I had to completely rebuild the style and look of the site from nothing more than some old screenshots. I was able to accomplish this over the course of a few days and the client was very satisfied with the site.",
+    "tags": [
+      "WordPress",
+      "PHP",
+      "Custom theme",
+      "Site restoration"
+    ],
+    "links": [],
     "featuredImage": {
       "src": "/img/uploads/strategy-360-rebuild-featured.webp",
       "width": 1000,

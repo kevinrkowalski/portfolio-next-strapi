@@ -8,7 +8,7 @@ const isContact = (item) => item.url === '/#contact'
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
-  const links = menuItems.filter((item) => !isContact(item))
+  const links = menuItems.filter((item) => item.inHeader !== false && !isContact(item))
   const contact = menuItems.find(isContact)
   const close = () => setIsMenuOpen(false)
 

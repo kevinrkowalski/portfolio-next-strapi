@@ -4,6 +4,7 @@ import Image from 'next/image'
 import SeoHead from '../components/SeoHead'
 import Page from '../layouts/Page'
 import { ArrowRight, GithubIcon, MailIcon, PhoneIcon } from '../components/Icons'
+import { ProjectLinks, TechTags } from '../components/ProjectMeta'
 import { getExcerpt } from '../helpers/helpers'
 import { getProjects, getSkills } from '../lib/content'
 import kevinImg from '../public/img/kevin.webp'
@@ -18,7 +19,7 @@ export default function Home({ projects, skills }) {
   return (
     <>
       <SeoHead
-        title="Kevin Kowalski | Web Developer, Designer, Marketer"
+        title="Kevin Kowalski | Web Developer in Massachusetts"
         description="Kevin Kowalski is a web designer and developer for hire. Check out some of my latest work or reach out and start a project!"
       />
       <Page>
@@ -29,16 +30,18 @@ export default function Home({ projects, skills }) {
             <h1 className="mt-6 font-display text-[3.4rem] leading-[1.02] tracking-tight sm:text-7xl lg:text-[5rem]">
               Hello! I'm <em className="text-sage-600">Kevin Kowalski</em>.
             </h1>
-            <p className="mt-7 text-lg font-medium text-ink-800">Developer, marketer &amp; technology enthusiast</p>
+            <p className="mt-7 text-lg font-medium text-ink-800">Web developer building with Next.js, SvelteKit &amp; WordPress</p>
             <p className="mt-4 max-w-xl text-lg leading-relaxed text-ink-600">
-              I'm a web developer with a love of making websites for people and businesses alike. I currently work for a
-              law firm, updating and maintaining their website every day, and I love transforming ideas into fully
-              featured websites that make heads turn.
+              I build and maintain production websites. Day to day, I keep a law firm's website updated and running
+              smoothly, and I design and develop websites for small businesses, from custom WordPress themes to
+              modern JavaScript frameworks.
             </p>
-            <p className="mt-4 text-lg text-ink-600">Ready to start a project together?</p>
             <div className="mt-10 flex flex-wrap gap-3">
-              <Link href="/#contact" className="btn-primary">Let's talk <ArrowRight /></Link>
-              <Link href="/#work" className="btn-ghost">See my work</Link>
+              <Link href="/#work" className="btn-primary">See my work <ArrowRight /></Link>
+              <Link href="/#contact" className="btn-ghost">Get in touch</Link>
+              <a href="https://github.com/kevinrkowalski" target="_blank" rel="noopener noreferrer" className="btn-ghost">
+                <GithubIcon className="h-4 w-4" /> GitHub
+              </a>
             </div>
           </div>
           <div className="lg:col-span-5">
@@ -68,7 +71,7 @@ export default function Home({ projects, skills }) {
 
             <div className="mt-16 space-y-20 md:mt-20 md:space-y-28">
               {projects.map((project, index) => {
-                const { title, description, featuredImage, slug } = project
+                const { title, description, featuredImage, slug, tags, links } = project
                 const reverse = index % 2 === 1
                 return (
                   <article key={slug} className="grid items-center gap-8 lg:grid-cols-12 lg:gap-14">
@@ -90,10 +93,14 @@ export default function Home({ projects, skills }) {
                     <div className="lg:col-span-5">
                       <span className="font-display text-2xl italic text-sage-500">{String(index + 1).padStart(2, '0')}</span>
                       <h3 className="mt-2 font-display text-4xl leading-tight sm:text-[2.75rem]">{title}</h3>
-                      <p className="mt-4 leading-relaxed text-ink-600">{getExcerpt(description)}</p>
-                      <Link href={`/projects/${slug}`} className="link-arrow mt-7">
-                        View project <ArrowRight /><span className="sr-only"> about my {title} project</span>
-                      </Link>
+                      <TechTags tags={tags} className="mt-5" />
+                      <p className="mt-5 leading-relaxed text-ink-600">{getExcerpt(description)}</p>
+                      <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3">
+                        <Link href={`/projects/${slug}`} className="link-arrow">
+                          View project <ArrowRight /><span className="sr-only"> about my {title} project</span>
+                        </Link>
+                        <ProjectLinks links={links} title={title} />
+                      </div>
                     </div>
                   </article>
                 )
@@ -107,13 +114,13 @@ export default function Home({ projects, skills }) {
           <div className="container">
             <div className="mx-auto max-w-2xl text-center">
               <p className="eyebrow eyebrow-light">My skills</p>
-              <h2 className="mt-5 font-display text-5xl leading-tight sm:text-6xl">What I know</h2>
-              <p className="mt-5 text-balance text-paper/70">Forgive the tech jargon &mdash; these are just some of the technologies and tools I'm familiar with.</p>
+              <h2 className="mt-5 font-display text-5xl leading-tight sm:text-6xl">What I work with</h2>
+              <p className="mt-5 text-balance text-paper/70">The languages, frameworks and platforms I use to design, build and ship websites and web apps.</p>
             </div>
-            <ul className="mx-auto mt-14 grid max-w-5xl grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+            <ul className="mx-auto mt-14 grid max-w-6xl grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
               {skills.map(({ name, src, width, height }) => (
-                <li key={name} className="flex flex-col items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-8 transition hover:border-sage-300/50 hover:bg-white/[0.07]">
-                  <Image src={src} width={width} height={height} alt="" loading="eager" className="h-14 w-14 object-contain" />
+                <li key={name} className="flex flex-col items-center gap-3.5 rounded-2xl border border-white/10 bg-white/[0.04] px-3 py-6 text-center transition hover:border-sage-300/50 hover:bg-white/[0.07]">
+                  <Image src={src} width={width} height={height} alt="" loading="eager" className="h-9 w-9 object-contain" />
                   <span className="text-sm font-medium tracking-wide text-paper/90">{name}</span>
                 </li>
               ))}

@@ -8,9 +8,10 @@ import Page from '../../layouts/Page'
 import SeoHead from '../../components/SeoHead'
 import CustomMarkdown from '../../components/CustomMarkdown'
 import { ArrowLeft, ArrowRight } from '../../components/Icons'
+import { ProjectLinks, TechTags } from '../../components/ProjectMeta'
 
 const Project = ({ project, nextProject }) => {
-  const { title, description, sliderImages, seo } = project
+  const { title, description, sliderImages, seo, tags, links } = project
   const { metaTitle, metaDescription, metaRobots } = seo
 
   return (
@@ -30,6 +31,8 @@ const Project = ({ project, nextProject }) => {
               <div className="lg:col-span-5">
                 <p className="eyebrow">Project</p>
                 <h1 className="mt-5 font-display text-5xl leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">{title}</h1>
+                <TechTags tags={tags} className="mt-7" />
+                <ProjectLinks links={links} title={title} className="mt-7" />
               </div>
               <CustomMarkdown className="prose-elegant lg:col-span-7 lg:pt-12">{description}</CustomMarkdown>
             </div>

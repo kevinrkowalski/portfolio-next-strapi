@@ -29,3 +29,7 @@ export const MenuIcon = ({ open, className = 'h-5 w-5' }) => (
     {open ? <path d="M6 6l12 12M18 6 6 18" /> : <path d="M4 8h16M4 16h16" />}
   </svg>
 )
+
+export const ArrowUpRight = ({ className = 'h-4 w-4' }) => (
+  <svg viewBox="0 0 24 24" className={className} {...base}><path d="M7 17 17 7M8 7h9v9" /></svg>
+)

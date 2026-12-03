@@ -1,18 +1,22 @@
 [
   {
     "title": "My Work",
-    "url": "/#work"
+    "url": "/#work",
+    "inHeader": true
   },
   {
     "title": "Skills",
-    "url": "/#skills"
+    "url": "/#skills",
+    "inHeader": true
   },
   {
     "title": "Areas I Serve",
-    "url": "/areas-i-serve/"
+    "url": "/areas-i-serve/",
+    "inHeader": false
   },
   {
     "title": "Contact",
-    "url": "/#contact"
+    "url": "/#contact",
+    "inHeader": true
   }
 ]

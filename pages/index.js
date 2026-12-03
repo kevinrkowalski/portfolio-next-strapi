@@ -3,7 +3,7 @@ import Image from 'next/image'
 
 import SeoHead from '../components/SeoHead'
 import Page from '../layouts/Page'
-import { ArrowRight, GithubIcon, MailIcon, PhoneIcon } from '../components/Icons'
+import { ArrowRight, GithubIcon, LinkedinIcon, MailIcon, PhoneIcon } from '../components/Icons'
 import { ProjectLinks, TechTags } from '../components/ProjectMeta'
 import { getExcerpt } from '../helpers/helpers'
 import { getProjects, getSkills } from '../lib/content'
@@ -13,7 +13,17 @@ const contactLinks = [
   { href: 'mailto:kevinrkowalski@gmail.com', label: 'Email', value: 'kevinrkowalski@gmail.com', Icon: MailIcon },
   { href: 'tel:401-484-1232', label: 'Phone', value: '(401) 484-1232', Icon: PhoneIcon },
   { href: 'https://github.com/kevinrkowalski', label: 'GitHub', value: 'github.com/kevinrkowalski', Icon: GithubIcon },
+  { href: 'https://www.linkedin.com/in/kevin-r-kowalski/', label: 'LinkedIn', value: 'linkedin.com/in/kevin-r-kowalski', Icon: LinkedinIcon },
 ]
+
+const personJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Kevin Kowalski',
+  jobTitle: 'Web Developer',
+  url: 'https://kevinkowalski.dev/',
+  sameAs: ['https://github.com/kevinrkowalski', 'https://www.linkedin.com/in/kevin-r-kowalski/'],
+}
 
 export default function Home({ projects, skills }) {
   return (
@@ -23,6 +33,7 @@ export default function Home({ projects, skills }) {
         description="Kevin Kowalski is a web designer and developer for hire. Check out some of my latest work or reach out and start a project!"
       />
       <Page>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
         {/* Hero */}
         <section className="container grid items-center gap-14 py-14 md:py-20 lg:grid-cols-12 lg:gap-10 lg:py-20">
           <div className="lg:col-span-7">
@@ -41,6 +52,9 @@ export default function Home({ projects, skills }) {
               <Link href="/#contact" className="btn-ghost">Get in touch</Link>
               <a href="https://github.com/kevinrkowalski" target="_blank" rel="noopener noreferrer" className="btn-ghost">
                 <GithubIcon className="h-4 w-4" /> GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/kevin-r-kowalski/" target="_blank" rel="noopener noreferrer" className="btn-ghost">
+                <LinkedinIcon className="h-4 w-4" /> LinkedIn
               </a>
             </div>
           </div>
@@ -140,7 +154,7 @@ export default function Home({ projects, skills }) {
               <ul className="mt-10 space-y-5">
                 {contactLinks.map(({ href, label, value, Icon }) => (
                   <li key={label}>
-                    <a href={href} className="group flex items-center gap-4">
+                    <a href={href} className="group flex items-center gap-4" {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
                       <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-ink/10 bg-white text-sage-600 transition group-hover:border-sage-400">
                         <Icon />
                       </span>

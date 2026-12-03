@@ -33,3 +33,9 @@ export const MenuIcon = ({ open, className = 'h-5 w-5' }) => (
 export const ArrowUpRight = ({ className = 'h-4 w-4' }) => (
   <svg viewBox="0 0 24 24" className={className} {...base}><path d="M7 17 17 7M8 7h9v9" /></svg>
 )
+
+export const LinkedinIcon = ({ className = 'h-5 w-5' }) => (
+  <svg viewBox="0 0 24 24" className={className} fill="currentColor" aria-hidden="true">
+    <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.83v1.5h.05c.53-1 1.84-1.85 3.79-1.85 4.05 0 4.83 2.5 4.83 5.95v5.4h-4v-4.8c0-1.15-.02-2.62-1.6-2.62-1.6 0-1.85 1.25-1.85 2.54v4.88h-4v-11Z" />
+  </svg>
+)

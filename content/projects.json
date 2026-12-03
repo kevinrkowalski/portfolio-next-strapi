@@ -2,11 +2,11 @@
   {
     "slug": "therapist-website",
     "title": "Therapist Website",
-    "description": "This website was needed by a Therapist looking to grow her online presence. She had never had a website before and was looking to present information to new potential clientele in a friendly and inviting way.\n\nWe started the project by discussing her needs and going over all the features she wanted to see on her new site. From there, we talked design basics and she sent me some ideas of sites she liked. Once we had that together I drafted up some designs and after approval built the site. It was built to be fully responsive and look great on devices of all sizes from mobile phones to desktop computers.\n\nThe website was built to put a focus on sharing information regarding her services while allowing potential clients a quick way to contact her for an appointment. Since completion, the client has received numerous communications from potential clientele via her website.",
+    "description": "This website was needed by a therapist looking to grow her online presence. She had never had a website before and was looking to present information to new potential clientele in a friendly and inviting way.\n\nWe started the project by discussing her needs and going over all the features she wanted to see on her new site. From there, we talked design basics and she sent me some ideas of sites she liked. Once we had that together, I drafted up some designs and after approval built the site. It was built to be fully responsive and look great on devices of all sizes from mobile phones to desktop computers.\n\nThe website was built to put a focus on sharing information regarding her services while allowing potential clients a quick way to contact her for an appointment. Since completion, the client has received numerous communications from potential clientele via her website.",
     "featuredImage": {
-      "src": "/img/uploads/small_kristyn_site_a753786758.png",
-      "width": 500,
-      "height": 303,
+      "src": "/img/uploads/therapist-website-featured.webp",
+      "width": 1000,
+      "height": 607,
       "alt": "Therapist Website Screenshot"
     },
     "sliderImages": [
@@ -44,12 +44,12 @@
   {
     "slug": "bay-state-web-development",
     "title": "Bay State Web Development",
-    "description": "This website was created for the start of my own web development company titled Bay State Web Development. I wanted to create a site that was both professional but fun. I created this site using NextJS and Tailwind. The main goal of the website is to showcase some of my projects, information about the company itself, as well as provide an easy way for potential clients to reach out.\n\nPlease feel free to browse the site at [baystatewebdevelopment.com](baystatewebdevelopment.com) and fill out the form or contact me if you're interested in starting a new project!",
+    "description": "This website was created for the start of my own web development company called Bay State Web Development. I wanted to create a site that was both professional and fun. I created this site using NextJS and Tailwind. The main goal of the website is to showcase some of my projects, information about the company itself, as well as provide an easy way for potential clients to reach out.\n\nPlease feel free to browse the site at [baystatewebdevelopment.com](https://baystatewebdevelopment.com) and fill out the form or contact me if you're interested in starting a new project!",
     "featuredImage": {
-      "src": "/img/uploads/small_Screenshot_2023_05_06_at_15_10_34_Small_Business_Websites_Bay_State_Web_Devlopment_ff487dfbd6.webp",
-      "width": 500,
-      "height": 265,
-      "alt": null
+      "src": "/img/uploads/bay-state-web-development-featured.webp",
+      "width": 1000,
+      "height": 529,
+      "alt": "Bay State Web Development website screenshot"
     },
     "sliderImages": [
       {
@@ -86,12 +86,12 @@
   {
     "slug": "medical-supplies-website",
     "title": "Medical Supplies Website",
-    "description": "This site was created for a medical sales professional who had previously only been selling products through catalogs. He wanted the site to feel fun and lighthearted, while still being professional and clean.\n\nThe website features a fully responsive design to suit customers on all devices including phones, tablets, and desktops. It also includes a full storefront with all the medical products listed and available for purchase. This site was created with a fellow designer and developer, together we crafted the layout and built the functionality to meet the needs of the owner.",
+    "description": "This site was created for a medical sales professional who had previously only been selling products through catalogs. He wanted the site to feel fun and lighthearted, while still being professional and clean.\n\nThe website features a fully responsive design to suit customers on all devices including phones, tablets, and desktops. It also includes a full storefront with all the medical products listed and available for purchase. This site was created with a fellow designer and developer; together we crafted the layout and built the functionality to meet the needs of the owner.",
     "featuredImage": {
-      "src": "/img/uploads/small_midmanmed_desktop_4e6799cca6.jpg",
-      "width": 500,
-      "height": 303,
-      "alt": null
+      "src": "/img/uploads/medical-supplies-website-featured.webp",
+      "width": 1000,
+      "height": 607,
+      "alt": "Medical Supplies Website website screenshot"
     },
     "sliderImages": [
       {
@@ -134,12 +134,12 @@
   {
     "slug": "strategy-360-rebuild",
     "title": "Strategy 360 Rebuild",
-    "description": "This website was completely non-functional and was showing PHP errors when I was brought in to restore it to it's previous state. The website was built with a fully custom WordPress theme.\n\nAfter some investigation I found the main causes of the PHP errors and worked to fix them. After fixing the cause of the errors I had to completely rebuild the style and look of the site from nothing more than some old screenshots. I was able to accomplish this over the course of a few days and the client was very satisfied with the site.",
+    "description": "This website was completely non-functional and was showing PHP errors when I was brought in to restore it to its previous state. The website was built with a fully custom WordPress theme.\n\nAfter some investigation, I found the main causes of the PHP errors and worked to fix them. After fixing the cause of the errors, I had to completely rebuild the style and look of the site from nothing more than some old screenshots. I was able to accomplish this over the course of a few days and the client was very satisfied with the site.",
     "featuredImage": {
-      "src": "/img/uploads/small_strategy_360_desktop_e330cb8598.jpg",
-      "width": 500,
-      "height": 281,
-      "alt": null
+      "src": "/img/uploads/strategy-360-rebuild-featured.webp",
+      "width": 1000,
+      "height": 563,
+      "alt": "Strategy 360 Rebuild website screenshot"
     },
     "sliderImages": [
       {

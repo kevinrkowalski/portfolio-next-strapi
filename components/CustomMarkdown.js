@@ -1,5 +1,5 @@
 import ReactMarkdown from 'react-markdown'
-import rehypeRaw from "rehype-raw";
+import rehypeRaw from 'rehype-raw'
 import Link from 'next/link'
 
 const CustomMarkdown = ({ children, className }) => {
@@ -7,7 +7,10 @@ const CustomMarkdown = ({ children, className }) => {
     <div className={className}>
       <ReactMarkdown
         components={{
-          a: props => <Link href={props.href}>{props.children}</Link>
+          a: ({ href, children: text }) =>
+            /^https?:\/\//.test(href)
+              ? <a href={href} target="_blank" rel="noopener noreferrer">{text}</a>
+              : <Link href={href}>{text}</Link>
         }}
         rehypePlugins={[rehypeRaw]}
       >
